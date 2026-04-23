@@ -1,0 +1,11 @@
+streamlit
+pandas
+yfinance
+dimod
+streamlit-option-menu
+scipy
+pypfopt
+numpy
+prophet
+plotly
+dwave-system
